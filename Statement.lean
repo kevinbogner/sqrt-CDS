@@ -1,7 +1,7 @@
 import Mathlib
 
 /-!
-# Square-root lower bounds for CDS, quantum CDS and f-routing
+# Square-root lower bounds for classical and quantum conditional disclosure of secrets and f-routing
 
 Theorem 1 is the conjunction `SqrtCDS.Theorem1`. Lemmas 2 and 3 are
 `QuantumCDS.HolevoBound` and `QuantumCDS.MatrixWalshBound`.

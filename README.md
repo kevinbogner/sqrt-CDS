@@ -1,6 +1,6 @@
 # sqrt-CDS
 
-Lean 4 formalization of *Square-root lower bounds for CDS, quantum CDS and f-routing*.
+Lean 4 formalization of *Square-root lower bounds for classical and quantum conditional disclosure of secrets and f-routing*.
 
 [Statement.lean](Statement.lean) defines the models and states the results using only Mathlib. [Proofs.lean](Proofs.lean) proves all three numbered results.
 
